@@ -1,0 +1,16 @@
+fastapi==0.141.1
+uvicorn[standard]==0.52.1
+sqlalchemy==2.0.51
+aiosqlite==0.22.1
+httpx==0.28.1
+pydantic==2.13.4
+pydantic-settings==2.15.0
+email-validator==2.3.0
+greenlet==3.3.2
+
+# For production Postgres instead of the default SQLite demo DB:
+# asyncpg==0.30.0
+
+# Dev/test only
+pytest==9.1.1
+pytest-asyncio==1.4.0
