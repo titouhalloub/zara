@@ -1,6 +1,6 @@
 # Zara-style Candidate Scoring & Feedback Service (demo)
 
-[![CI](https://github.com/reda-halloub/zara-scoring-service/actions/workflows/ci.yml/badge.svg)](https://github.com/reda-halloub/zara-scoring-service/actions/workflows/ci.yml)
+[![CI](https://github.com/titouhalloub/zara/actions/workflows/ci.yml/badge.svg)](https://github.com/titouhalloub/zara/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
 A small, self-contained prototype of three pieces from micro1's published
